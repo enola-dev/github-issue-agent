@@ -1,0 +1,2 @@
+prompt = "@../agent.md {{args}}"
+description = "Find a relevant GitHub issue e.g. for an error message in context, or can create one."

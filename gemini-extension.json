@@ -1,4 +1,14 @@
 {
-  "name": "custom-commands",
-  "version": "1.0.0"
+  "name": "github-issue",
+  "version": "1.0.0",
+  "contextFileName": "agent.md",
+  "mcpServers": {
+    "github": {
+      "httpUrl": "https://api.githubcopilot.com/mcp/",
+      "trust": false,
+      "headers": {
+        "Authorization": "Bearer $GITHUB_PAT"
+      }
+    }
+  }
 }
