@@ -1,6 +1,6 @@
 # GitHub Issues 🐛 AI Agent
 
-This AI Agent will find a relevant GitHub issue e.g. for an error message in context. If you request it, it can also create a new one about it; like this:
+This AI Agent will find relevant GitHub issues for error messages; like this:
 
     (You ask AI to run some command which fails:)
 
@@ -10,22 +10,22 @@ This AI Agent will find a relevant GitHub issue e.g. for an error message in con
 
     /issue
 
-    (Agent now tries to find relevant GitHub repo,
-     and searches its issues for something related to error.
-     Of nothing found, it will propose text for creating one,
-     and can directly do so - after you confirm.)
+The Agent will now:
 
-The agent will now 
+1. Find a relevant GitHub repo
+1. Search its issues for something related to the error
+1. If nothing found, propose text for creating one;
+   it can directly do so - after you confirm
 
 ## ♊ Gemini CLI
 
 Create a [GitHub Personal Access Token](https://github.com/settings/personal-access-tokens/new) (PAT),
-just for _Public Repositories_ and simply do NOT _Add Permission_ for anything - just a (basic) one;
-then copy/paste it into your `.gemini/.env` with `GITHUB_PAT=github_pat_...`. Then install this:
+just for _Public Repositories_ and simply do NOT _Add Permission_ for anything - just a (basic) one.
+Then copy/paste it into your `.gemini/.env` with `GITHUB_PAT=github_pat_...`. Now install:
 
     gemini extensions install https://github.com/enola-dev/github-issue-agent
 
-and now start `gemini` as usual, and use the new `/issue` command for this, as above.
+After you start `gemini` (as usual), use the new `/issue` command, as above.
 
 ## 👩‍✈️ Copilot
 
